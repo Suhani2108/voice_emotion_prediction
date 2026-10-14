@@ -5,7 +5,7 @@ import tempfile
 import os
 
 # ---------- PAGE CONFIG ----------
-st.set_page_config(page_title="Voice Personality AI", page_icon="🎤", layout="centered")
+st.set_page_config(page_title="Voice Emotion AI", page_icon="🎤", layout="centered")
 
 # ---------- UI ----------
 st.markdown("## 🎤 Voice Personality AI")
