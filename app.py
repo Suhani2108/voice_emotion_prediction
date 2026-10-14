@@ -8,7 +8,7 @@ import os
 st.set_page_config(page_title="Voice Emotion AI", page_icon="🎤", layout="centered")
 
 # ---------- UI ----------
-st.markdown("## 🎤 Voice Personality AI")
+st.markdown("## 🎤 Voice Emotion AI")
 st.markdown("Speak or upload audio to detect emotion")
 
 # ---------- FEATURE EXTRACTION ----------
